@@ -17,3 +17,6 @@ jobs:
 
       - name: validate javascript file
         run: test -f script.js
+
+      - name: validate javascript code
+        run: node --check script.js
